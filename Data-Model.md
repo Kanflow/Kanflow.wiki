@@ -7,7 +7,7 @@ I have tried to use PostgreSQL data types where possible (https://www.postgresql
 - Use singulars for tables (i.e. Item not Items)
 - Camel case for column names
 - Always use ID rather than Id or id
-- Don't prefix timestamps with utc, assume all timestamps are UTC.
+- Don't prefix timestamps with UTC, assume all timestamps are UTC.
 
 ## Item
 An item is an individual task in Kanflow.
