@@ -11,7 +11,7 @@ I have tried to use PostgreSQL data types where possible (https://www.postgresql
 ## Item
 
 ### Description
-An item is an individual task in Kanflow.
+An item is an individual task in Kanflow
 
 ### Schema
 | Column               | Data type | Constraints | Notes                                                        |
@@ -32,9 +32,9 @@ An item is an individual task in Kanflow.
 
 ### Notes
 - Do we want to support multiple providers and change the todoistID to an externalID and a providerID?
-- Should status be an enum or a string? String would provide more flexibility in supporting more states?
 - Do we support deleted or remove completely?
 - How do we track transition timestamps so we can work out how long an item stayed in each status?
+- Sub-tasks?
 
 ## Status
 
@@ -53,7 +53,7 @@ Status is used to determine the stages an item can traverse in it's workflow.
 | lastUpdateTimestamp  | timestamp |             | The datetime in UTC which the status was last updated        |
 
 ### Notes
-
+- 
 
 
 ## Project
@@ -77,7 +77,7 @@ A project is used to group one or more items together. They are typically a fini
 | todoistID            | varchar   |             | The ID for the task in todoist                               |
 
 ### Notes
-
+- Notes for a project?
 
 ## User
 
