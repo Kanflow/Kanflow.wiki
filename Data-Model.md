@@ -1,5 +1,3 @@
-# Data Model
-
 ## Data Types
 I have tried to use PostgreSQL data types where possible (https://www.postgresql.org/docs/11/datatype.html)
 
