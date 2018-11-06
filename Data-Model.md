@@ -18,7 +18,7 @@ An item is an individual task in Kanflow.
 | id                   | uuid      | PK.         |                                                              |
 | name                 | varchar   | Not null    | The name of the todo item                                    |
 | description          | varchar   |             | A longer description of the todo item                        |
-| status               | enum      |             | ? The status that an item is in e.g. In Progress             |
+| status               | enum      |             | String? The status that an item is in (e.g. In Progress)     |
 | createdTimestamp     | timestamp |             | The datetime in UTC which the item was created               |
 | lastUpdateTimestamp  | timestamp |             | The datetime in UTC which the item was last updated          |
 | lastSyncTimestamp    | timestamp |             | The datetime in UTC which the item was last synchronised with todoist |
