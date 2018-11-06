@@ -99,5 +99,6 @@ A user is a person who uses Kanflow
 ### Notes
 - Is this the best place to store the API key?
 
+## Kitten
 
-
+![Kitten](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fimages2.fanpop.com%2Fimages%2Fphotos%2F5800000%2Fhappy-kitten-kittens-5890512-1600-1200.jpg&f=1)
