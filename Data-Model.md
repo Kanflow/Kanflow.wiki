@@ -28,7 +28,7 @@ An item is an individual task in Kanflow
 | created_timestamp    | timestamp |             | The datetime in UTC which the item was created               |
 | last_updated_timestamp  | timestamp |             | The datetime in UTC which the item was last updated          |
 | last_sync_timestamp    | timestamp |             | The datetime in UTC which the item was last synchronised with todoist |
-| todoistID            | varchar   |             | The ID for the item in todoist                               |
+| todoist_ID            | varchar   |             | The ID for the item in todoist                               |
 
 ### Notes
 - Do we want to support multiple providers and change the todoistID to an externalID and a providerID?
@@ -99,4 +99,4 @@ A user is a person who uses Kanflow
 
 ## Kitten
 
-![Kitten](https://giphy.com/gifs/cPxRDvlSj9QKA/html5)
+![Kitten](https://media.giphy.com/media/cPxRDvlSj9QKA/giphy.gif)
