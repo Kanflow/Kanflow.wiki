@@ -90,7 +90,7 @@ A project is used to group one or more items together. They are typically a fini
 | completed_timestamp   | timestamp |             | The datetime in UTC which the project was completed          |
 | created_timestamp     | timestamp |             | The datetime in UTC which the project was created            |
 | last_updated_timestamp  | timestamp |             | The datetime in UTC which the project was last updated       |
-| last_sync_timestamp    | timestamp |             | The datetime in UTC which the project was last synchronised with the provider |
+
 
 
 ### Notes
