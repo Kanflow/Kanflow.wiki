@@ -91,8 +91,7 @@ A project is used to group one or more items together. They are typically a fini
 | created_timestamp     | timestamp |             | The datetime in UTC which the project was created            |
 | last_updated_timestamp  | timestamp |             | The datetime in UTC which the project was last updated       |
 | last_sync_timestamp    | timestamp |             | The datetime in UTC which the project was last synchronised with the provider |
-| external_provider_ID      | uuid   |             | The ID for the external provider that the project is synchronised with                          |
-| external_item_ID            | varchar   |             | The ID for the project at the external provider                            |
+
 
 ### Notes
 - Notes for a project?
