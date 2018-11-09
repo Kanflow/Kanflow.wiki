@@ -16,7 +16,7 @@ An item is an individual task in Kanflow
 ### Schema
 | Column               | Data type | Constraints | Notes                                                        |
 | :------------------- | :-------- | :-----------| :----------------------------------------------------------- |
-| id                   | uuid      | PK.         |                                                              |
+| ID                   | uuid      | PK.         |                                                              |
 | name                 | varchar   | Not null    | The name of the todo item                                    |
 | description          | varchar   |             | A longer description of the todo item                        |
 | status               | uuid      |             | The ID for the status that an item is in (e.g. In Progress)  |
@@ -28,13 +28,30 @@ An item is an individual task in Kanflow
 | created_timestamp    | timestamp |             | The datetime in UTC which the item was created               |
 | last_updated_timestamp  | timestamp |             | The datetime in UTC which the item was last updated          |
 | last_sync_timestamp    | timestamp |             | The datetime in UTC which the item was last synchronised with todoist |
-| todoist_ID            | varchar   |             | The ID for the item in todoist                               |
+| external_provider_ID      | uuid   |             | The ID for the external provider that the item is synchronised with                          |
+| external_item_ID            | varchar   |             | The ID for the item at the external provider                            |
 
 ### Notes
-- Do we want to support multiple providers and change the todoistID to an externalID and a providerID?
 - Do we support deleted or remove completely?
 - How do we track transition timestamps so we can work out how long an item stayed in each status?
 - Sub-tasks?
+
+## Provider
+
+### Description
+A provider is a third party platform/product used to synchronise items with.
+
+### Schema
+| Column               | Data type | Constraints | Notes                                                        |
+| :------------------- | :-------- | :-----------| :---------------------------------------------------------- |
+| ID                   | uuid      | PK.         |                                                             |
+| name                 | varchar   | Not null    | The name of the provider                                    |
+| created_timestamp    | timestamp |             | The datetime in UTC which the status was created            |
+| API_secret           | varchar   |             |                                                             |
+| API_key              | varchar   |             |                                                             |
+
+### Notes
+- 
 
 ## Status
 
@@ -44,7 +61,7 @@ Status is used to determine the stages an item can traverse in it's workflow.
 ### Schema
 | Column               | Data type | Constraints | Notes                                                        |
 | :------------------- | :-------- | :-----------| :----------------------------------------------------------- |
-| id                   | uuid      | PK.         |                                                              |
+| ID                   | uuid      | PK.         |                                                              |
 | name                 | varchar   | Not null    | The name of the status                                       |
 | description          | varchar   | Not null    | A longer description of the status                           |
 | archived             | boolean   |             |                                                              |
@@ -64,7 +81,7 @@ A project is used to group one or more items together. They are typically a fini
 ### Schema
 | Column               | Data type | Constraints | Notes                                                        |
 | :------------------- | :-------- | :-----------| :----------------------------------------------------------- |
-| id                   | uuid      | PK.         |                                                              |
+| ID                   | uuid      | PK.         |                                                              |
 | name                 | varchar   | Not null    | The name of the project                                      |
 | description          | varchar   |             | A longer description of the project                          |
 | completed            | boolean   |             |                                                              |
@@ -73,8 +90,9 @@ A project is used to group one or more items together. They are typically a fini
 | completed_timestamp   | timestamp |             | The datetime in UTC which the project was completed          |
 | created_timestamp     | timestamp |             | The datetime in UTC which the project was created            |
 | last_updated_timestamp  | timestamp |             | The datetime in UTC which the project was last updated       |
-| last_sync_timestamp    | timestamp |             | The datetime in UTC which the project was last synchronised with todoist |
-| todoist_ID            | varchar   |             | The ID for the task in todoist                               |
+| last_sync_timestamp    | timestamp |             | The datetime in UTC which the project was last synchronised with the provider |
+| external_provider_ID      | uuid   |             | The ID for the external provider that the project is synchronised with                          |
+| external_item_ID            | varchar   |             | The ID for the project at the external provider                            |
 
 ### Notes
 - Notes for a project?
@@ -87,15 +105,15 @@ A user is a person who uses Kanflow
 ### Schema
 | Column               | Data type | Constraints | Notes                                                        |
 | :------------------- | :-------- | :-----------| :----------------------------------------------------------- |
-| id                   | uuid      | PK.         |                                                              |
+| ID                   | uuid      | PK.         |                                                              |
 | name                 | varchar   | Not null    | The name of the user                                         |
 | email                | varchar   | Not null    | The email address of the user                                |
 | verified             | boolean   |             | If the email has been verified                               |
 | password             | varchar   | Not null    | Bcrypt?                                                      |
-| todoist_API_key        | varchar   | Not null    |                                                              |
+
 
 ### Notes
-- Is this the best place to store the API key?
+- 
 
 ## Kitten
 
